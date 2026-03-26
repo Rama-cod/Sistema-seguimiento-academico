@@ -1,0 +1,22 @@
+{
+ "100": {
+  "nombre": "Matematica",
+  "estado": true
+ },
+ "101": {
+  "nombre": "Historia",
+  "estado": true
+ },
+ "102": {
+  "nombre": "Literatura",
+  "estado": true
+ },
+ "103": {
+  "nombre": "Musica",
+  "estado": false
+ },
+ "111": {
+  "nombre": "Quimica",
+  "estado": true
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "1000": {
+  "nombre": "Ramiro Eiras",
+  "estado": true
+ },
+ "1004": {
+  "nombre": "Santiago",
+  "estado": true
+ },
+ "1006": {
+  "nombre": "Ivan",
+  "estado": true
+ },
+ "1007": {
+  "nombre": "Ludmila",
+  "estado": false
+ },
+ "1002": {
+  "nombre": "Martin",
+  "estado": true
+ },
+ "1005": {
+  "nombre": "Luciana Flores",
+  "estado": true
+ },
+ "1001": {
+  "nombre": "Micaela Cuellar",
+  "estado": true
+ },
+ "1999": {
+  "nombre": "Nicolas Tettamanti",
+  "estado": true
+ }
+}
